@@ -1102,6 +1102,7 @@ class Executor(RemoteExecutor):
                 )
 
             call += set_gres_string(job)
+            print(f"SLURM submission call for job {job.jobid}: {call}")
 
             if not job.resources.get("runtime"):
                 self.logger.warning(
